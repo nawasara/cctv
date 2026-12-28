@@ -68,7 +68,7 @@ class Index extends Component
             'ip_address' => ['required', 'ip'],
             'rtsp_port' => ['required', 'integer', 'min:1', 'max:65535'],
             'http_port' => ['required', 'integer', 'min:1', 'max:65535'],
-            'channel' => ['required', 'integer', 'min:1', 'max:16'],
+            'channel' => ['required', 'integer', 'min:1', 'max:'.Camera::MAX_CHANNEL],
             'subtype' => ['required', 'integer', 'in:0,1'],
             'video_codec' => ['required', 'string', 'in:auto,h264,h265'],
             'username' => ['required', 'string', 'max:255'],

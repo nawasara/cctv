@@ -168,7 +168,7 @@
                     @error('http_port') <p class="mt-1 text-xs text-rose-600">{{ $message }}</p> @enderror
                 </div>
                 <div>
-                    <x-nawasara-ui::form.input label="Channel (1-16)" type="number" wire:model="channel" />
+                    <x-nawasara-ui::form.input label="Channel" type="number" wire:model="channel" />
                     @error('channel') <p class="mt-1 text-xs text-rose-600">{{ $message }}</p> @enderror
                 </div>
                 <div>

@@ -19,6 +19,15 @@ class Camera extends Model
 {
     use LogsActivity;
 
+    /**
+     * Channel tertinggi yang boleh dicatat: batas kolom `unsignedTinyInteger`.
+     *
+     * Bukan 16. Batas 16 lama mengikuti DVR pertama, dan NVR pengganti
+     * (Desember 2026) melaporkan 64 channel; kamera di channel 17 ke atas
+     * tidak dapat ditambahkan sama sekali, tanpa pesan yang menjelaskan sebab.
+     */
+    public const MAX_CHANNEL = 255;
+
     protected $table = 'nawasara_cctv_cameras';
 
     protected $fillable = [
